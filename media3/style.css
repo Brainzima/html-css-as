@@ -1,0 +1,21 @@
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+li{
+    padding: 10px;
+    background-color: rgb(102, 12, 12);
+    border-radius: 5px;
+    color: white;    
+}
+
+@media (max-width: 600px){
+    ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
