@@ -1,0 +1,20 @@
+.container{
+    height: 50vh;
+    background-color: aliceblue;
+}
+.row{
+
+}
+.col{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2rem;
+    border: 1px solid red;
+}
+.row2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+}
+.photo{
+    grid-row: 1/4;
+}
