@@ -1,0 +1,25 @@
+.one{
+    filter: blur(7px);
+}
+.two{
+    filter:brightness(120%);
+}
+.three{
+    filter: contrast(120%);
+}
+.four{
+    /* drop-shadow(x-axis  y-axis  blur color) */
+    filter: drop-shadow(10px 10px 5px grey);
+}
+.five{
+    filter: grayscale();
+}
+.six{
+    filter: hue-rotate(145deg);
+}
+.seven{
+    filter: invert();
+}
+.eight{
+    clip-path: circle();
+}
