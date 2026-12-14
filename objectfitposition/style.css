@@ -1,0 +1,32 @@
+.box{
+    width: 400px;
+    height: 250px;
+    border: 5px solid red
+}
+.one{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.two{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.box2{
+    width: 150px;
+    height: 250px;
+    border: 5px solid red
+}
+.three{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.four{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 95% 100%;
+}
